@@ -1,0 +1,10 @@
+match_id,date,team1,team2,venue,toss_winner,toss_decision,winner,result,result_margin
+1,2026-03-28,SRH,RCB,M Chinnaswamy Stadium Bengaluru,RCB,bowl,RCB,wickets,6
+2,2026-04-05,RCB,CSK,M Chinnaswamy Stadium Bengaluru,CSK,bowl,RCB,runs,43
+3,2026-04-10,RCB,RR,Barsapara Stadium Guwahati,RR,bowl,RR,wickets,6
+4,2026-04-12,RCB,MI,Wankhede Stadium Mumbai,MI,bowl,RCB,runs,18
+5,2026-04-15,LSG,RCB,M Chinnaswamy Stadium Bengaluru,RCB,bowl,RCB,wickets,5
+6,2026-04-18,RCB,DC,M Chinnaswamy Stadium Bengaluru,DC,bowl,DC,wickets,6
+7,2026-04-24,GT,RCB,M Chinnaswamy Stadium Bengaluru,RCB,bowl,RCB,wickets,5
+8,2026-04-27,DC,RCB,Arun Jaitley Stadium Delhi,RCB,bowl,RCB,wickets,9
+9,2026-04-30,RCB,GT,Narendra Modi Stadium Ahmedabad,GT,bowl,GT,wickets,4

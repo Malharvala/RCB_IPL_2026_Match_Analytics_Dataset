@@ -1,0 +1,10 @@
+match_id,innings,player,runs,balls,fours,sixes,strike_rate,dismissal
+1,2,Virat Kohli,69,38,5,5,181.58,not out
+2,1,Tim David,70,25,3,8,280.0,not out
+3,1,Rajat Patidar,63,40,4,4,157.5,out
+4,1,Phil Salt,78,36,6,6,216.67,out
+5,2,Virat Kohli,49,34,6,1,144.12,out
+6,1,Phil Salt,63,38,4,3,165.79,out
+7,2,Virat Kohli,81,44,8,4,184.09,out
+8,2,Devdutt Padikkal,34,13,3,3,261.54,not out
+9,1,Devdutt Padikkal,40,24,5,2,166.67,out
